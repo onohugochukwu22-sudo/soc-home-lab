@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+
+# Sensitive files - never commit real credentials/configs from the lab
+*.pem
+*.key
+wazuh-passwords.txt
+wazuh-certificates.tar
+config.yml
